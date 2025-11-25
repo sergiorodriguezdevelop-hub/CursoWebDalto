@@ -1,0 +1,7 @@
+.box
+{
+    width: 100px;
+    height: 100px;
+    background: hsl(167, 36%, 49%);
+    margin:  20px;
+}
